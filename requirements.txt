@@ -1,0 +1,18 @@
+pandas
+numpy
+scipy
+scikit-learn
+matplotlib
+seaborn
+joblib
+gemmi
+mendeleev>=0.20  # glawe_number
+Boruta
+xgboost
+tabpfn
+CBFV
+mp-api
+pymatgen
+python-docx
+shap
+mace-torch

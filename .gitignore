@@ -1,0 +1,14 @@
+# Only the pipeline code is tracked. Everything else -- CIFs (ICSD-licensed), data matrices,
+# results, caches, figures, reports -- stays local.
+*
+!*/
+!.gitignore
+!README.md
+!LICENSE
+!requirements.txt
+!data_preparation/*.py
+!feature_selection/*.py
+!model_training/*.py
+!ood_detection/*.py
+!predicting_structures/*.py
+__pycache__/
